@@ -1,21 +1,27 @@
 {
-  "users": [],
   "publish": {
-    "publishPagesApp": false,
-    "publishSHA": "",
-    "publishISODate": ""
+    "publish_pages_app": false,
+    "publish_sha": "",
+    "publish_iso_date": ""
   },
+  "users": [],
   "project": {
-    "title": "Zora Neale Hurston’s Works Progress Administration Recordings",
-    "description": "",
-    "language": "",
-    "slug": "",
-    "authors": "",
-    "mediaPlayer": "universal",
-    "autoPopulateHomePage": "true",
-    "additionalUsers": [],
-    "": {},
-    "createdAt": "",
-    "updatedAt": ""
+    "github_org": "trentwintermeier",
+    "is_private": false,
+    "title": "Zora Neale Hurston's WPA Field Recordings 1939",
+    "description": "\nThis digital edition by Tanya Clement transcribes and contextualizes recordings of the Harlem Renaissance writer and anthropologist Zora Neale Hurston doing fieldwork in Jacksonville, FL.",
+    "language": "en",
+    "slug": "ZNH-AVAnnotate",
+    "creator": "trentwintermeier",
+    "authors": "FirstName LastName",
+    "media_player": "avannotate",
+    "auto_populate_home_page": true,
+    "additional_users": [],
+    "tags": {
+      "tagGroups": [],
+      "tags": []
+    },
+    "created_at": "2026-02-03T20:27:40.119Z",
+    "updated_at": "2026-02-03T20:27:40.119Z"
   }
 }
